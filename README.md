@@ -174,13 +174,13 @@
 
 | Ranked | Hours Coded | Daily Avg |
 | ------ | ----------- | --------- |
-| 7624 | 6 hrs 27 mins | 55 mins |
+| 5417 | 10 hrs 20 mins | 1 hr 28 mins |
 
-#### Top Language (Other)
+#### Top Language (YAML)
 
 | Ranked | Hours Coded | Daily Avg |
 | ------ | ----------- | --------- |
-| - | 1 hr 49 mins | 15 mins |
+| 240 | 2 hrs 44 mins | 23 mins |
 
 
 <!-- Wakatime-End -->
