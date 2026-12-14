@@ -142,26 +142,60 @@
 #### Code Time Calculation Initiated on March 19, 2024
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C153%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C163%20hrs%2024%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 100.2 kB Used in GitHub's Storage 
+> 📦 100.4 kB Used in GitHub's Storage 
  > 
 > 🏆 119 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 15 Public Repositories 
+> 📜 12 Public Repositories 
  > 
-> 🔑 9 Private Repositories 
+> 🔑 12 Private Repositories 
  > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                23 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
+🌆 Daytime                138 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
+🌃 Evening                656 commits         ██████░░░░░░░░░░░░░░░░░░░   25.46 % 
+🌙 Night                  1760 commits        █████████████████░░░░░░░░   68.30 % 
+```
+📅 **I'm Most Productive on Monday** 
+
+```text
+Monday                   448 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.38 % 
+Tuesday                  347 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
+Wednesday                349 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.54 % 
+Thursday                 378 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
+Friday                   371 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
+Saturday                 396 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
+Sunday                   288 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Kolkata
+
+💬 Programming Languages: 
+YAML                     2 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   22.99 % 
+C#                       2 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   22.86 % 
+TypeScript               1 hr 39 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.87 % 
+Other                    1 hr 34 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
+Markdown                 1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
+```
+
 **Timeline**
 
 ![Lines of Code chart](https://raw.githubusercontent.com/Nicconike/Nicconike/master/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 00:37:24 UTC
+ Last Updated on 14/12/2026 08:15:28 UTC
 <!--END_SECTION:waka-->
 
 ### GitHub Streak 🔥
