@@ -208,13 +208,13 @@ Markdown                 1 hr 25 mins        ███░░░░░░░░�
 
 | Ranked | Hours Coded | Daily Avg |
 | ------ | ----------- | --------- |
-| 5417 | 10 hrs 20 mins | 1 hr 28 mins |
+| 7486 | 7 hrs 54 mins | 1 hr 7 mins |
 
-#### Top Language (YAML)
+#### Top Language (C#)
 
 | Ranked | Hours Coded | Daily Avg |
 | ------ | ----------- | --------- |
-| 240 | 2 hrs 44 mins | 23 mins |
+| None | 4 hrs 24 mins | 37 mins |
 
 
 <!-- Wakatime-End -->
